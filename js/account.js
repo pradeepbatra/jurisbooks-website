@@ -92,9 +92,10 @@
     // plan
     var pl = $('acctPlan'); pl.textContent = '';
     var dl = el('dl', 'acct-kv');
-    var status = el('span', 'acct-badge ' + (a.plan.active ? 'ok' : 'bad'), a.plan.active ? 'Active' : (a.plan.reason === 'trial_expired' ? 'Trial ended' : 'Expired'));
+    var phoneFree = a.plan.reason === 'phone_free';   // signed up in the Android app: Mobile Free, on the phone only
+    var status = el('span', 'acct-badge ' + (a.plan.active || phoneFree ? 'ok' : 'bad'), a.plan.active ? 'Active' : phoneFree ? 'In the Android app' : (a.plan.reason === 'trial_expired' ? 'Trial ended' : 'Expired'));
     kv(dl, 'Plan', a.plan.label); kv(dl, 'Status', status);
-    kv(dl, a.plan.active ? 'Valid until' : 'Ended on', a.plan.until >= 9e15 ? 'No end date' : fDate(a.plan.until) + (a.plan.active && a.plan.daysLeft != null ? '  (' + a.plan.daysLeft + ' day' + (a.plan.daysLeft === 1 ? '' : 's') + ' left)' : ''));
+    if (!phoneFree) kv(dl, a.plan.active ? 'Valid until' : 'Ended on', a.plan.until >= 9e15 ? 'No end date' : fDate(a.plan.until) + (a.plan.active && a.plan.daysLeft != null ? '  (' + a.plan.daysLeft + ' day' + (a.plan.daysLeft === 1 ? '' : 's') + ' left)' : ''));
     kv(dl, 'Companies', (a.companies.filter(function (c) { return c.role === 'owner'; }).length) + ' of ' + a.plan.maxCompanies);
     kv(dl, 'Computers at a time', String(a.plan.maxSeats) + (a.plan.extraSeats ? '  (' + (a.plan.baseSeats || 1) + ' in the plan + ' + a.plan.extraSeats + ' extra)' : ''));
     (a.plan.seatGrants || []).forEach(function (g) { kv(dl, 'Extra seats', g.n + ' until ' + fDate(g.until) + (g.source === 'free' ? ' (given free)' : '')); });
