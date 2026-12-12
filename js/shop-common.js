@@ -14,8 +14,8 @@
       { plan: 'basic', label: 'Basic', price: 10000, renewal: 10000 },
       { plan: 'premium', label: 'Premium', price: 15000, renewal: 15000 },
       { plan: 'business', label: 'Business Premium', price: 20000, renewal: 20000 },
-      { plan: 'android', label: 'Mobile Premium', price: 3999, renewal: 3999, phoneOnly: true },
-      { plan: 'androidbasic', label: 'Mobile Basic', price: 1999, renewal: 1999, phoneOnly: true }
+      { plan: 'android', label: 'Mobile Premium', price: 1999, renewal: 1999, phoneOnly: true },
+      { plan: 'androidbasic', label: 'Mobile Basic', price: 999, renewal: 999, phoneOnly: true }
     ],
     offers: [],
     seatDiscount: 10, msgPrice: 500, msgYearLimit: 2000,
