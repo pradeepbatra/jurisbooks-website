@@ -15,7 +15,7 @@
 (function () {
   var META_PIXEL_ID = '';        // numbers only, from Meta Events Manager
   var GOOGLE_ADS_ID = 'AW-18557889902'; // like AW-123456789, from Google Ads > Goals > Conversions
-  var GOOGLE_LEAD_LABEL = '';    // the conversion label of the lead action in Google Ads
+  var GOOGLE_LEAD_LABEL = 'BLfLCO_ch88dEO7ai5FF'; // "Website lead" conversion in Google Ads (created 18 Dec 2026)
 
   if (!META_PIXEL_ID && !GOOGLE_ADS_ID) return;
 
