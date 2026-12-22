@@ -14,7 +14,6 @@ window.JB_HELP = {
     premium: 'Premium, Business Premium and Mobile Premium',
     premiumpc: 'Premium and Business Premium',
     business: 'Business Premium',
-    noMobileBasic: 'Every plan except Mobile Basic',
     offline: 'Jurisbooks Offline (Windows)'
   },
   topics: [
@@ -119,7 +118,7 @@ window.JB_HELP = {
     { id: 'stock', group: 'Items & stock', title: 'Live stock', plan: 'all', where: 'Items / Inventory, Reports > Stock Summary',
       text: 'Stock goes up with purchases and down with sales by itself. See stock in hand and its value any time, with low-stock warnings. You can allow or stop selling below zero.',
       keys: ['stock', 'stock kitna', 'quantity', 'low stock', 'negative stock', 'closing stock', 'inventory value'] },
-    { id: 'godowns', group: 'Items & stock', title: 'Godowns (more than one store)', plan: 'noMobileBasic', where: 'Business Settings > Items & Stock > Use godowns, then Godowns',
+    { id: 'godowns', group: 'Items & stock', title: 'Godowns (more than one store)', plan: 'all', where: 'Business Settings > Items & Stock > Use godowns, then Godowns',
       text: 'Keep stock in more than one place. Each bill says which godown; move stock with Stock Transfers (with a challan); see stock in each godown. Godown staff can mark goods received from a phone link.',
       keys: ['godown', 'warehouse', 'store', 'branch', 'stock transfer', 'location', 'gudam'] },
     { id: 'barcode', group: 'Items & stock', title: 'Barcodes', plan: 'premium', where: 'Settings > Barcode Settings; Purchase > Print Barcode Labels',
@@ -179,10 +178,10 @@ window.JB_HELP = {
       keys: ['invoice number', 'bill number', 'series', 'prefix', 'numbering'] },
 
     // ---------- GST ----------
-    { id: 'gstreports', group: 'GST', title: 'GST reports', plan: 'noMobileBasic', where: 'Reports > GST Reports',
+    { id: 'gstreports', group: 'GST', title: 'GST reports', plan: 'all', where: 'Reports > GST Reports',
       text: 'Summary (for GSTR-3B), B2B / B2C, HSN-wise, rate-wise, credit/debit notes and party-wise tax: everything your CA needs, for any dates.',
       keys: ['gst report', 'gstr', '3b', 'gstr-3b', 'hsn summary', 'b2b', 'b2c', 'tax report', 'ca'] },
-    { id: 'gstr1', group: 'GST', title: 'GSTR-1 file', plan: 'noMobileBasic', where: 'Reports > GST Reports > GSTR-1 file',
+    { id: 'gstr1', group: 'GST', title: 'GSTR-1 file', plan: 'all', where: 'Reports > GST Reports > GSTR-1 file',
       text: 'Jurisbooks makes the GSTR-1 file for the month or quarter. Upload it on gst.gov.in (Returns > GSTR-1 > Prepare Offline > Upload). Jurisbooks does not file the return itself.',
       keys: ['gstr1', 'gstr-1', 'gstr 1', 'gstr 1 file', 'return file', 'json', 'upload', 'file return', 'gst return'] },
     { id: 'gstcalc', group: 'GST', title: 'CGST, SGST and IGST by themselves', plan: 'all', where: '',
@@ -230,7 +229,7 @@ window.JB_HELP = {
       text: 'Your books are the same on the Windows program, any browser (app.jurisbooks.com) and the Android app. What you enter on one shows on the others in seconds.',
       keys: ['mobile', 'phone', 'android', 'browser', 'sync', 'multi device', 'laptop', 'app'] },
     { id: 'mobileplans', group: 'People & devices', title: 'Mobile plans (phone only)', plan: 'all', where: 'Android app',
-      text: 'Mobile Basic and Mobile Premium are cheaper plans that work only in the Jurisbooks Android app. Mobile Basic has no GST reports; Mobile Premium adds them, barcodes and media.',
+      text: 'Mobile Premium is a plan that works only in the Jurisbooks Android app, without a computer: full accounting, GST reports, barcodes and media, with no ads and no bill limit. Mobile Free is the free start.',
       keys: ['mobile plan', 'phone plan', 'android plan', 'mobile basic', 'mobile premium'] },
 
     // ---------- Settings ----------
@@ -260,7 +259,7 @@ window.JB_HELP = {
 
     // ---------- Plans & buying ----------
     { id: 'plans', group: 'Plans & buying', title: 'Plans', plan: 'all', where: 'jurisbooks.com/pricing.html',
-      text: 'Basic: complete billing, stock, accounts and GST reports, 2 companies. Premium: adds barcodes, Stock Performance, media, website, dispatch, 5 companies. Business Premium: 10 companies and 2 logins. Mobile Basic / Mobile Premium for the Android app only. See today\'s prices and offers on the Pricing page. Prices are exclusive of GST; GST is extra, where applicable.',
+      text: 'Basic: complete billing, stock, accounts and GST reports, 2 companies. Premium: adds barcodes, Stock Performance, media, website, dispatch, 5 companies. Business Premium: 10 companies and 2 logins. Mobile Premium for the Android app only. See today\'s prices and offers on the Pricing page. Prices are exclusive of GST; GST is extra, where applicable.',
       keys: ['price', 'pricing', 'cost', 'kitne ka', 'plan', 'basic', 'premium', 'business premium', 'rate', 'charges', 'fees'] },
     { id: 'buy', group: 'Plans & buying', title: 'How to buy or renew', plan: 'all', where: 'jurisbooks.com > Buy',
       text: 'Buy or renew on jurisbooks.com: press Buy, verify your mobile number, choose the plan and years, and pay online. The plan switches on by itself. Longer plans get a better discount. Pay only on jurisbooks.com.',

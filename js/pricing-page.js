@@ -84,9 +84,9 @@
     if (pr.payments && pr.payments.provider !== 'none') { buy.href = 'checkout.html?plan=seats&seats=' + n + '&years=' + y + '&for=' + plan; buy.textContent = 'Buy ' + n + ' seat' + (n > 1 ? 's' : '') + ' · ' + S.rs(n * each); }
     else { buy.href = 'contact.html?interest=seats#enquiry'; buy.textContent = 'Buy extra seats'; }
   }
-  // The two mobile plans (Mobile Basic, Mobile Premium): the price of a year, with the best running offer.
+  // The mobile plan (Mobile Premium): the price of a year, with the best running offer.
   function renderMobile(pr) {
-    [['androidbasic', 'mobileBasicPrice', 'mobileBasicNote'], ['android', 'mobilePremiumPrice', 'mobilePremiumNote']].forEach(function (m) {
+    [['android', 'mobilePremiumPrice', 'mobilePremiumNote']].forEach(function (m) {
       var price = document.getElementById(m[1]), note = document.getElementById(m[2]), lp = S.listPrice(pr, m[0], 1);
       if (!price || !note || !lp) return;
       price.textContent = S.rs(lp.total);
@@ -97,7 +97,7 @@
   function renderMsg(pr) {
     var yrs = document.getElementById('msgYears'), buy = document.getElementById('msgBuy');
     if (!yrs || !buy) return;
-    var each = pr.msgPrice || 500, y = Number(yrs.value) || 1;
+    var each = pr.msgPrice || 600, y = Number(yrs.value) || 1;
     document.getElementById('msgTotal').textContent = S.rs(y * each);
     document.getElementById('msgEach').textContent = S.rs(each) + ' per year';
     document.getElementById('msgLimit').textContent = (pr.msgYearLimit || 2000).toLocaleString('en-IN');

@@ -12,16 +12,16 @@
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
   var state = { pricing: S.DEFAULT, plan: qs.get('plan') || 'premium', years: Math.min(5, Math.max(1, Number(qs.get('years')) || 1)), seats: Math.min(20, Math.max(1, Number(qs.get('seats')) || 1)), pass: '', account: null, quote: null, busy: false };
-  if (!/^(basic|premium|business|android|androidbasic|seats|messages)$/.test(state.plan)) state.plan = 'premium';
+  if (!/^(basic|premium|business|android|seats|messages)$/.test(state.plan)) state.plan = 'premium';
   // Opened by a payment link from a sales person (checkout.html?link=...): the plan, the years and the price are
   // fixed by the link; the buyer only proves the mobile number the link was made for, and pays.
   var LINK = (function () { var t = qs.get('link') || ''; return /^[A-Za-z0-9_-]{16,40}$/.test(t) ? t : ''; })();
   var linkInfo = null;
-  var cameForMobile = state.plan === 'android' || state.plan === 'androidbasic';
+  var cameForMobile = state.plan === 'android';
   var isSeats = function () { return state.plan === 'seats'; };
   // Customer messages: invoices and receipts to the customer's own customers by SMS (an add-on).
   var isMsg = function () { return state.plan === 'messages'; };
-  var msgPrice = function () { return state.pricing.msgPrice || 500; };
+  var msgPrice = function () { return state.pricing.msgPrice || 600; };
   // before signing in the plan is not known: the price shown is for the plan named in the link (?for=), else Basic's;
   // after step 2 the cloud works it out for the customer's own plan.
   var seatFor = (function () { try { var f = new URLSearchParams(location.search).get('for'); return /^(basic|premium|business)$/.test(f || '') ? f : 'basic'; } catch (e) { return 'basic'; } })();
@@ -36,6 +36,9 @@
       // The mobile only plan is offered here only to someone who came for it (the app's own "Buy plan" button),
       // until the app is on Google Play.
       if (p.phoneOnly && !cameForMobile) return;
+      // HIDE-BP (22 Dec 2026): Business Premium is not shown to new customers. It still appears when someone arrives with a Business Premium link (renewal / upgrade). To show it again, delete this line.
+      if (p.plan === 'business' && state.plan !== 'business') return;
+      if (p.plan === 'androidbasic') return;   // Mobile Basic was removed (22 Dec 2026); the cloud no longer sends it either
       var lp = S.listPrice(state.pricing, p.plan, 1);
       var b = el('button', 'co-plan' + (p.plan === state.plan ? ' is-on' : ''));
       b.type = 'button'; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', p.plan === state.plan ? 'true' : 'false');

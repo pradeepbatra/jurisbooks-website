@@ -333,7 +333,7 @@
   // the money and approves; the answer comes back under "My requests". Once per customer, with a payment, the
   // sales person may give 7 free days at once so the customer can work while the request waits.
   var PAY_MODES = [['upi', 'UPI'], ['bank', 'Bank transfer'], ['cash', 'Cash'], ['cheque', 'Cheque'], ['card', 'Card'], ['other', 'Other']];
-  var REQ_PLANS = [['', 'Only record the payment'], ['basic', 'Basic'], ['premium', 'Premium'], ['business', 'Business Premium'], ['androidbasic', 'Mobile Basic'], ['android', 'Mobile Premium']];
+  var REQ_PLANS = [['', 'Only record the payment'], ['basic', 'Basic'], ['premium', 'Premium'], ['business', 'Business Premium'], ['android', 'Mobile Premium']];
   var MODE_NAME = {}; PAY_MODES.forEach(function (m) { MODE_NAME[m[0]] = m[1]; });
   function today() { return new Date(Date.now() + 5.5 * 3600000).toISOString().slice(0, 10); }
   function sessionGone(e) { if (e.code === 'portal-expired' || /sign in again/i.test(e.message)) { setPass(''); showSignIn('Please sign in again.'); return true; } return false; }
