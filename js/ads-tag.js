@@ -4,10 +4,11 @@
    SWITCHED OFF until the IDs below are filled in. With both blank this file does
    nothing: no bar, no cookies, nothing loaded.
 
-   Once an ID is set, a slim bar asks the visitor to Allow or say No thanks, after
-   the terms bar has gone. Nothing loads from Meta or Google unless they press Allow,
-   and the choice is remembered in their own browser. A "lead" is counted when an
-   allowed visitor opens the app, downloads, calls, WhatsApps or sends an enquiry.
+   Once an ID is set, the tags load on every visit (owner's choice, 24 Dec 2026:
+   no Allow prompt), and a slim note says that using the website means agreeing to
+   cookies, after the terms bar has gone. Anyone who pressed "No thanks" on the old
+   prompt is still left alone. A "lead" is counted when a visitor opens the app,
+   downloads, calls, WhatsApps or sends an enquiry.
 
    Only on the public pages: not on checkout, My Account, the sales page or the
    packer page.
@@ -68,21 +69,16 @@
   function showBar() {
     if (document.getElementById('adsBar')) return;
     var bar = document.createElement('div');
-    bar.id = 'adsBar'; bar.className = 'agree-bar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Advertising cookies');
-    var who = GOOGLE_ADS_ID && META_PIXEL_ID ? 'Google and Meta' : (GOOGLE_ADS_ID ? 'Google' : 'Meta');
-    bar.innerHTML = '<p>May we use ' + who + ' cookies to see which of our ads work? <a href="privacy.html#p11">Details</a></p>' +
-                    '<button type="button" class="agree-btn" data-v="yes">Allow</button>' +
-                    '<button type="button" class="agree-btn agree-btn-plain" data-v="no">No thanks</button>';
+    bar.id = 'adsBar'; bar.className = 'agree-bar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Cookies');
+    bar.innerHTML = '<p>By using this website you agree to our use of cookies. <a href="privacy.html#p11">Details</a></p>' +
+                    '<button type="button" class="agree-btn">OK</button>';
     document.body.appendChild(bar);
     function size() { document.documentElement.style.setProperty('--agree-h', bar.offsetHeight + 'px'); }
     document.body.classList.add('has-agree-bar'); size(); window.addEventListener('resize', size);
-    bar.addEventListener('click', function (e) {
-      var v = e.target.getAttribute('data-v');
-      if (!v) return;
-      remember(v); window.removeEventListener('resize', size); bar.remove();
+    bar.querySelector('button').addEventListener('click', function () {
+      remember('yes'); window.removeEventListener('resize', size); bar.remove();
       document.body.classList.remove('has-agree-bar');
       document.documentElement.style.removeProperty('--agree-h');
-      if (v === 'yes') start();
     });
   }
 
@@ -94,10 +90,11 @@
     document.addEventListener('jb-enquiry-sent', countLead);
 
     var said = choice();
-    if (said === 'yes') { start(); return; }
     if (said === 'no') return;
+    start();
+    if (said === 'yes') return;
     if (!document.getElementById('agreeBar')) { showBar(); return; }
-    // The terms bar is still up: ask once it has been answered.
+    // The terms bar is still up: show the note once it has been answered.
     document.addEventListener('click', function wait(e) {
       if (e.target.closest && e.target.closest('#agreeBar .agree-btn')) {
         document.removeEventListener('click', wait);
