@@ -14,9 +14,9 @@
    ========================================================================== */
 window.JURISBOOKS_VERSIONS = {
   editions: {
-    trial:    { name: 'Trial',            latest: '1.5.38', released: '25 Dec 2026' },
-    basic:    { name: 'Basic',            latest: '1.5.38', released: '25 Dec 2026' },
-    premium:  { name: 'Premium',          latest: '1.5.38', released: '25 Dec 2026' },
-    business: { name: 'Business Premium', latest: '1.5.38', released: '25 Dec 2026' }
+    trial:    { name: 'Trial',            latest: '1.5.40', released: '25 Dec 2026' },
+    basic:    { name: 'Basic',            latest: '1.5.40', released: '25 Dec 2026' },
+    premium:  { name: 'Premium',          latest: '1.5.40', released: '25 Dec 2026' },
+    business: { name: 'Business Premium', latest: '1.5.40', released: '25 Dec 2026' }
   }
 };
