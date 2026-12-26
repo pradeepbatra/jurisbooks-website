@@ -1,0 +1,66 @@
+/* Sample 3 look, laid over the live site's own stylesheet so every page keeps its content. */
+:root{--ink:#131C33;--ink-soft:#5d6578;--paper:#FAF9F5;--paper-shade:#F1EEE5;--paper-shade-2:#E2DDCF;--card:#FFFFFF;
+ --rule:#E2DDCF;--rule-strong:#c3bca8;--brass:#8C6D25;--brass-strong:#73591b;--green:#2E6B4C;--green-bg:#E9F0EA;--accent:#8C6D25;
+ --shadow:0 34px 60px -44px rgba(19,28,51,.5);color-scheme:light}
+body{font-family:'IBM Plex Sans','Segoe UI',system-ui,Roboto,sans-serif}
+h1,h2,h3,h4,.plan-name{font-family:'Source Serif 4',Cambria,Georgia,serif}
+body main h1,body main h2{font-weight:500;letter-spacing:-.018em}
+body main h1 em,body main h2 em{color:var(--brass);font-weight:400}
+body main .hero h1{font-size:clamp(2.5rem,5vw,4.1rem)}
+body main .eyebrow,body main .hero-online .eyebrow{color:#8C6D25}
+body main .eyebrow{font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.22em;display:inline-flex;align-items:center;gap:12px}
+body main .eyebrow::before{content:"";width:34px;height:1px;background:#CDA24B}
+body main .btn{border-radius:3px;font-weight:500}
+body main .btn:hover{transform:none}
+body main .btn-primary,body main .btn-download.is-live{background:#131C33;color:#fff}
+body main .hero-visual,body main .hero-visual-online{background:#131C33;border-radius:10px;box-shadow:var(--shadow)}
+body main .pillars,body main .pillar-row,body main .feature-row,body main .timeline-row{border-color:#cfc8b3}
+body main .pillar-row .idx{font-family:'Source Serif 4',serif;font-style:italic;font-size:1rem}
+body main .feature-grid{background:#cfc8b3;border-color:#cfc8b3}
+body main .feature-card{background:var(--paper)}
+body main .cta-band{background:var(--paper-shade);border-block:1px solid var(--rule)}
+body main .version-card,body main .contact-card,body main .enquiry-card,body main .acct-card,body main .download-card,body main .plan-card{border-radius:4px;box-shadow:var(--shadow)}
+body main .version-card,body main .plan-card{border-top:3px solid #CDA24B}
+body main .plan-card.is-featured{border:1px solid #131C33;border-top:3px solid #131C33}
+body main .plan-badge{background:#131C33;color:#fff;border-radius:2px}
+body main .plan-limits svg{color:var(--brass)}
+body main .plan-price .amount{font-family:'Source Serif 4',serif;font-weight:500}
+body main .download-card-online{border-left:4px solid #131C33}
+
+
+.nx-unused{position:fixed;left:0;bottom:0;z-index:60;background:#CDA24B;color:#131C33;font:600 12px 'IBM Plex Sans',sans-serif;padding:3px 10px}
+.nx-header{position:sticky;top:0;z-index:50;background:rgba(250,249,245,.95);backdrop-filter:blur(10px);border-bottom:1px solid #E2DDCF;font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif}
+.nx-wrap{width:min(1240px,100% - 36px);margin-inline:auto}
+.nx-nav{display:flex;align-items:center;gap:12px;height:76px}
+.nx-header a,.nx-footer a{text-decoration:none}
+.nx-brand{display:flex;align-items:center;gap:8px;font:600 1.35rem 'Source Serif 4',Georgia,serif;color:#131C33;white-space:nowrap}
+.nx-brand svg{width:34px;height:34px}
+.nx-brand b{color:#8C6D25;font-weight:600}
+.nx-brand sup{font-size:.45em}
+.nx-links{display:flex;gap:19px;margin-left:auto;margin-right:10px;font-size:.89rem;white-space:nowrap}
+.nx-links a{color:#1d2740}
+.nx-links a:hover,.nx-links a.on{color:#8C6D25}
+.nx-links .nx-only{display:none}
+.nx-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:40px;padding:0 17px;border-radius:3px;border:1px solid #8C6D25;background:#8C6D25;color:#fff!important;font-size:.9rem;font-weight:600;white-space:nowrap}
+.nx-btn svg{width:16px;height:16px;flex:none}
+.nx-buy{background:#131C33;border-color:#131C33}
+.nx-burger{display:none;background:none;border:1px solid #E2DDCF;border-radius:3px;width:40px;height:40px;font-size:1.15rem;color:#131C33;cursor:pointer}
+@media(max-width:1180px){
+ .nx-links{display:none}
+ .nx-dl{margin-left:auto}
+ .nx-burger{display:block}
+ .nx-open .nx-links{display:flex;flex-direction:column;gap:0;position:absolute;top:76px;left:0;right:0;margin:0;background:#FAF9F5;border-bottom:1px solid #E2DDCF;padding:6px 22px 18px;max-height:calc(100vh - 80px);overflow:auto}
+ .nx-open .nx-links a{padding:10px 0;font-size:1.05rem}
+}
+@media(max-width:600px){.nx-buy{display:none}.nx-links .nx-only{display:block}.nx-nav{gap:8px}.nx-btn{padding:0 11px;font-size:.84rem}.nx-brand{font-size:1.15rem}.nx-brand svg{width:28px;height:28px}}
+@media(max-width:350px){.nx-btn svg{display:none}.nx-brand{font-size:1rem}}
+.nx-footer{border-top:1px solid #E2DDCF;background:#FAF9F5;padding:54px 0 64px;font:400 .9rem/1.7 'IBM Plex Sans','Segoe UI',sans-serif;color:#5d6578}
+.nx-fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+.nx-footer h4{color:#131C33;font:600 .72rem 'IBM Plex Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;margin:0 0 12px}
+.nx-col a{display:block;padding:3px 0;color:#5d6578}
+.nx-col a:hover{color:#8C6D25}
+.nx-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:36px;padding-top:20px;border-top:1px solid #E2DDCF;font-size:.82rem}
+@media(max-width:760px){.nx-fg{grid-template-columns:1fr 1fr}.nx-fg>div:first-child{grid-column:1/-1}}
+.nx-footer .news-form{margin-top:14px;max-width:330px}
+.nx-footer .news-row input{border:1px solid #c3bca8;border-radius:3px;background:#fff;color:#131C33}
+.nx-footer .news-row .btn{border:1px solid #131C33;border-radius:3px;background:#131C33;color:#fff;font-weight:600;cursor:pointer}

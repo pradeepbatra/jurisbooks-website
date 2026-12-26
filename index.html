@@ -19,377 +19,205 @@
 <link rel="icon" href="favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20261109b">
-<link rel="stylesheet" href="css/home-live.css">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/home-new.css?v=20261226">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Jurisbooks","url":"https://jurisbooks.com/","logo":"https://jurisbooks.com/images/logo-mark.png","description":"GST billing, inventory and complete double-entry accounting software for Indian businesses.","sameAs":["https://www.youtube.com/@Jurisbooks","https://www.instagram.com/jurisbooks_18/"]}
 </script>
 </head>
 <body>
+<div class="nx-header" id="nx"><div class="nx-wrap nx-nav"><a class="nx-brand" href="index.html"><svg viewBox="0 0 200 200"><path fill="#CDA24B" opacity=".95" d="M18 58 L94 40 L94 158 L18 148 Z"/><path fill="#CDA24B" opacity=".95" d="M182 58 L106 40 L106 158 L182 148 Z"/><rect fill="#CDA24B" x="98" y="36" width="4" height="126"/><text x="55" y="98" font-family="Georgia,serif" font-weight="700" font-size="46" text-anchor="middle" fill="#10162A">J</text><text x="145" y="98" font-family="Georgia,serif" font-weight="700" font-size="46" text-anchor="middle" fill="#10162A">B</text><rect fill="#10162A" x="38" y="118" width="34" height="4"/><rect fill="#10162A" x="38" y="132" width="26" height="4"/><rect fill="#10162A" x="128" y="118" width="34" height="4"/><rect fill="#10162A" x="128" y="132" width="26" height="4"/></svg><span>Juris<b>books<sup>™</sup></b></span></a><nav class="nx-links"><a href="index.html" class="on" aria-current="page">Home</a><a href="online.html">Online</a><a href="offline.html">Offline</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="demo.html">Demo</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="account.html">My Account</a><a href="https://app.jurisbooks.com" target="_blank" rel="noopener" target="_blank" rel="noopener">Open App</a><a class="nx-only" href="checkout.html">Buy</a></nav><a class="nx-btn nx-dl" href="download.html" data-direct-download="online-windows" title="Download Jurisbooks for Windows"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download</a><a class="nx-btn nx-buy" href="checkout.html">Buy</a><button type="button" class="nx-burger" aria-label="Toggle menu" onclick="document.getElementById('nx').classList.toggle('nx-open')">☰</button></div></div>
 
-<header class="site-header">
-  <div class="container nav-row">
-    <a href="index.html" class="brand">
-      <svg viewBox="0 0 200 200"><path fill="#CDA24B" opacity=".95" d="M18 58 L94 40 L94 158 L18 148 Z"/><path fill="#CDA24B" opacity=".95" d="M182 58 L106 40 L106 158 L182 148 Z"/><rect fill="#CDA24B" x="98" y="36" width="4" height="126"/><text x="55" y="98" font-family="Georgia,serif" font-weight="700" font-size="46" text-anchor="middle" fill="#10162A">J</text><text x="145" y="98" font-family="Georgia,serif" font-weight="700" font-size="46" text-anchor="middle" fill="#10162A">B</text><rect fill="#10162A" x="38" y="118" width="34" height="4"/><rect fill="#10162A" x="38" y="132" width="26" height="4"/><rect fill="#10162A" x="128" y="118" width="34" height="4"/><rect fill="#10162A" x="128" y="132" width="26" height="4"/></svg>
-      Juris<span class="brand-accent">books<sup class="tm">™</sup></span>
-    </a>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="online.html">Online</a></li>
-      <li><a href="offline.html">Offline</a></li>
-      <li><a href="pricing.html">Pricing</a></li>
-      <li><a href="features.html">Features</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="account.html">My Account</a></li>
-      <li class="nav-app-li"><a href="https://app.jurisbooks.com" target="_blank" rel="noopener">Open App</a></li>
-      <li class="nav-demo-li"><a href="demo.html">Demo</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="checkout.html" class="btn btn-primary nav-buy">Buy</a>
-      <a href="download.html" class="btn nav-dl" data-direct-download="online-windows"><span style="display:inline-block;line-height:1.1;text-align:center;">Download<span style="display:block;font-size:.72em;font-weight:500;white-space:nowrap;">for Windows</span></span></a>
-      <a href="https://app.jurisbooks.com" target="_blank" rel="noopener" class="btn nav-app">Open App</a>
-      <a href="demo.html" class="btn btn-outline">Demo</a>
-      <button class="nav-toggle" aria-label="Toggle menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-      </button>
-    </div>
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div class="hgrid">
+   <div>
+    <div class="label">GST billing and accounting</div>
+    <h1>Your business, <i>in good order.</i></h1>
+   </div>
+   <div>
+    <p class="lede">Invoices, stock and complete double-entry accounts, kept together. You raise the bill; the books follow.</p>
+    <div class="row"><a class="btn" href="#editions">Start a free trial</a><a class="btn o" href="demo.html">See the demo</a></div>
+    <p class="fine">Seven days free. No card needed.</p>
+   </div>
   </div>
-</header>
+  <div class="frame"><img src="images/screens/01-dashboard-1600.webp" alt="Jurisbooks dashboard (sample data)"></div>
+  <div class="facts">
+   <div><strong>Double-entry</strong><span>Every entry, on both sides</span></div>
+   <div><strong>GST</strong><span>CGST, SGST, IGST worked out</span></div>
+   <div><strong>Two editions</strong><span>In the cloud, or on your computer</span></div>
+   <div><strong>Hindi · English</strong><span>Help from people, all 7 days</span></div>
+  </div>
+ </div>
+</section>
 
-<main>
-
-  <section class="hero home-hero" aria-labelledby="home-h">
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow">GST billing &amp; accounting for Indian businesses</div>
-        <h1 id="home-h">Accounting made effortless. <em>Exact to the last paisa.</em></h1>
-        <p class="lede">Jurisbooks brings GST invoicing, inventory and complete double-entry accounting together in one composed, capable application. Every bill posts itself to the right ledgers, every report reconciles, and your books balance &mdash; every single day.</p>
-        <p style="font-weight:600;color:var(--ink);margin:0 0 22px;">You don&rsquo;t need to learn accounting to maintain accounts with us.</p>
-        <div class="hero-ctas">
-          <a href="#online" class="btn btn-primary">Jurisbooks</a>
-          <a href="#offline" class="btn btn-outline">Jurisbooks Offline</a>
-          <a href="https://app.jurisbooks.com" target="_blank" rel="noopener" class="btn btn-outline">Open App</a>
-        </div>
-        <div class="hero-proof">
-          <div class="item"><span class="num">7 days</span><span class="label">Free trial, no card needed</span></div>
-          <div class="item"><span class="num">100%</span><span class="label">Double-entry, always balanced</span></div>
-          <div class="item"><span class="num">CGST · SGST · IGST</span><span class="label">Worked out on every invoice</span></div>
-        </div>
-      </div>
-      <div class="live-hero" aria-hidden="true">
-        <div class="live-screen"><div class="bar"><i></i><i></i><i></i></div><div class="live-fade" id="heroFade"><img class="on" src="images/themes/classic.webp" width="1100" height="626" alt="" decoding="async"></div></div>
-        <img class="live-phone" src="images/screens/16-packer-phone.webp" width="480" height="816" alt="" decoding="async">
-        <span class="live-chip c1">GST worked out</span>
-        <span class="live-chip c2">Packed &middot; 4 bags</span>
-        <span class="live-chip c3">Books balanced</span>
-      </div>
+<section>
+ <div class="wrap split">
+  <div>
+   <div class="label">One entry</div>
+   <h2>Write it once. <i>It is recorded everywhere.</i></h2>
+   <p style="margin-top:20px">A single sale updates your stock, the customer&rsquo;s account, your sales and your GST at the same moment. So the Trial Balance, Profit &amp; Loss and Balance Sheet stay in agreement without month-end repair work.</p>
+   <a class="more" href="features.html">All features</a>
+  </div>
+  <div>
+   <div class="inv" aria-label="Sample GST sale invoice">
+    <div class="inv-top">
+     <div><strong>Bright Star Traders</strong>14, Sadar Bazaar, Delhi - 110006<br>GSTIN: 07ABCDE1234F1Z5<br>+91 98765 43210</div>
+     <div class="r"><strong>SALE INVOICE</strong>No: INV-26-27-0378<br>Date: 25 Sept 2026</div>
     </div>
-  </section>
-
-  <div class="live-ticker" aria-hidden="true"><ul><li>POS / Counter</li><li>Packing &amp; Dispatch</li><li>Seven screen colours</li><li>Four icon styles</li><li>UPI QR on every bill</li><li>Bill by SMS</li><li>GSTR-1 file</li><li>E-way bill file</li><li>Batch &amp; expiry stock</li><li>Price lists</li><li>Bill-wise profit</li><li>Delivery challans</li><li>Recycle bin</li><li>Import from Tally or Vyapar</li><li>POS / Counter</li><li>Packing &amp; Dispatch</li><li>Seven screen colours</li><li>Four icon styles</li><li>UPI QR on every bill</li><li>Bill by SMS</li><li>GSTR-1 file</li><li>E-way bill file</li><li>Batch &amp; expiry stock</li><li>Price lists</li><li>Bill-wise profit</li><li>Delivery challans</li><li>Recycle bin</li><li>Import from Tally or Vyapar</li></ul></div>
-
-  <section class="section live-new" id="whats-new" aria-labelledby="new-h">
-    <div class="container">
-      <div class="section-head reveal">
-        <div class="eyebrow">New in Jurisbooks</div>
-        <h2 id="new-h">Always growing with the way you work.</h2>
-        <p>The latest additions, from the look of your screen to the moment the goods leave your shop.</p>
-      </div>
-      <div class="live-grid">
-        <article class="live-card wide reveal">
-          <div>
-            <span class="live-new-tag">Colours &amp; icons</span>
-            <h3>Make it look the way you like.</h3>
-            <p>Seven screen colours and four icon styles: Classic, Line, Colour tiles and Comic. Press a colour to see it.</p>
-            <ul class="live-swatches" id="themeSwatches">
-            <li><button type="button" data-theme="classic" aria-label="Classic Navy" aria-pressed="true" title="Classic Navy" style="--a:#12283f;--b:#0e7c66;"></button></li>
-            <li><button type="button" data-theme="gold" aria-label="Black &amp; Gold" aria-pressed="false" title="Black &amp; Gold" style="--a:#1c1b19;--b:#8a6a1c;"></button></li>
-            <li><button type="button" data-theme="ocean" aria-label="Ocean Blue" aria-pressed="false" title="Ocean Blue" style="--a:#0c3553;--b:#1b6aab;"></button></li>
-            <li><button type="button" data-theme="plum" aria-label="Royal Plum" aria-pressed="false" title="Royal Plum" style="--a:#3a1f4d;--b:#74409a;"></button></li>
-            <li><button type="button" data-theme="sunset" aria-label="Sunset Orange" aria-pressed="false" title="Sunset Orange" style="--a:#8a2a12;--b:#d24a12;"></button></li>
-            <li><button type="button" data-theme="tropical" aria-label="Tropical Pink" aria-pressed="false" title="Tropical Pink" style="--a:#0a4a57;--b:#d6246e;"></button></li>
-            <li><button type="button" data-theme="violet" aria-label="Electric Violet" aria-pressed="false" title="Electric Violet" style="--a:#2a1263;--b:#6c2bd9;"></button></li>
-            </ul>
-            <div class="live-theme-name" id="themeName" aria-live="polite">Classic Navy</div>
-          </div>
-          <div class="live-theme-shot"><img id="themeShot" src="images/themes/classic.webp" width="1100" height="626" style="display:block;width:100%;height:auto;" alt="Jurisbooks dashboard in Classic Navy" loading="lazy" decoding="async"></div>
-        </article>
-        <article class="live-card reveal">
-          <span class="live-new-tag">POS / Counter</span>
-          <h3>A billing counter that keeps up.</h3>
-          <p>Scan or tap items, take cash, UPI or card, and print. The sale goes into your books by itself.</p>
-          <p class="live-small">Restaurants can mark each order Dine in, with a table number, or On the go (Jurisbooks cloud).</p>
-          <img class="pic" src="images/screens/10-pos-800.webp" width="800" height="500" alt="Jurisbooks POS counter screen" loading="lazy" decoding="async">
-        </article>
-        <article class="live-card reveal">
-          <span class="live-new-tag">Packing &amp; Dispatch</span>
-          <h3>From bill to bags to the lorry.</h3>
-          <p>After a sale or a purchase return, choose Self or Via us. Your packing staff get a proper slip on their phone, without rates or amounts, and you see every order move.</p>
-          <ul class="live-steps" id="dispatchSteps"><li class="on">With packer</li><li>Packing</li><li>Packed</li><li>With transport</li></ul>
-          <p class="live-small">With Premium and Business Premium in Jurisbooks cloud. Packing staff use it free.</p>
-          <div class="live-dispatch-pics">
-            <img class="pic" src="images/screens/15-dispatch-800.webp" width="800" height="500" alt="Jurisbooks Dispatch page showing each order, its packer and its status" loading="lazy" decoding="async">
-            <img class="ph" src="images/screens/16-packer-phone.webp" width="480" height="816" alt="The Packer page on a phone, with a packing slip" loading="lazy" decoding="async">
-          </div>
-        </article>
-      </div>
+    <div class="inv-to"><b>Customer: Mehta Retail Mart</b><br>Sector 8, Rohini, Delhi<br>GSTIN: 07AAAPM3333C1Z3 · State: Delhi (07)</div>
+    <table>
+     <tr><th>#</th><th>Item</th><th class="x">HSN</th><th>Qty</th><th>Rate</th><th class="x">GST</th><th>Amount</th></tr>
+     <tr><td>1</td><td>Modular Switch 6A</td><td class="x">8536</td><td>11</td><td>70.00</td><td class="x">18%</td><td>770.00</td></tr>
+     <tr><td>2</td><td>Wall Socket 16A</td><td class="x">8536</td><td>12</td><td>92.00</td><td class="x">18%</td><td>1,104.00</td></tr>
+     <tr><td>3</td><td>Exhaust Fan 9 inch</td><td class="x">8414</td><td>5</td><td>885.00</td><td class="x">18%</td><td>4,425.00</td></tr>
+    </table>
+    <div class="sums">
+     <div><span>Subtotal (28 pcs)</span><span>₹6,299.00</span></div>
+     <div><span>CGST 9%</span><span>₹566.91</span></div>
+     <div><span>SGST 9%</span><span>₹566.91</span></div>
+     <div><span>Round off</span><span>+ ₹0.18</span></div>
+     <div class="g"><span>Grand total</span><span>₹7,433.00</span></div>
+     <div><span>Received (bank)</span><span>₹3,717.00</span></div>
+     <div><b>Balance</b><b>₹3,716.00</b></div>
     </div>
-  </section>
+    <div class="words"><b>Amount in words:</b> Rupees Seven Thousand Four Hundred Thirty Three Only<br>Goods once sold will not be taken back. Subject to Delhi jurisdiction.</div>
+   </div>
+   <ul class="effects">
+    <li><span>Customer owes</span><b>+ ₹3,716.00</b></li>
+    <li><span>Bank</span><b>+ ₹3,717.00</b></li>
+    <li><span>Sales</span><b>+ ₹6,299.00</b></li>
+    <li><span>GST payable</span><b>+ ₹1,133.82</b></li>
+    <li><span>Stock</span><b>28 pcs less</b></li>
+   </ul>
+   <p class="fine">Sample invoice of a fictional business.</p>
+  </div>
+ </div>
+</section>
 
-  <section class="section editions" id="editions" aria-labelledby="editions-h">
-    <div class="container">
-      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
-        <div class="eyebrow">Two editions</div>
-        <h2 id="editions-h">One standard of accuracy, the way you prefer to work.</h2>
-        <p>Both editions share the same billing, inventory and accounting engine. Choose where your books live.</p>
-      </div>
+<section id="new">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="label">Lately added</div><h2>New in Jurisbooks, <i>this season.</i></h2></div>
+   <p>Recent additions that tell you what is working, and what needs your attention today.</p>
+  </div>
+  <div class="new">
+   <article class="wide"><h3>Business Analysis</h3><p>Sales, purchases and expenses for the dates you choose, set against the dates before them. See what is doing well, what is not, and what to look at.</p>
+    <ul class="chips"><li>Sales</li><li>Purchases</li><li>Expenses</li><li>This month, last month, 3 months or the year</li></ul></article>
+   <article><h3>To Do</h3><p>One page for the things that are easy to forget.</p>
+    <ul class="chips"><li>Payment follow-up</li><li>Cheques to deposit</li><li>Repeat bills</li><li>Reorder list</li><li>Reward points</li></ul></article>
+   <article><h3>Money to collect and to pay</h3><p>Straight from Reports, in one press.</p>
+    <ul class="chips"><li>Outstanding &amp; Aging</li><li>Total Receivable</li><li>Total Payable</li></ul></article>
+   <article class="wide"><h3>Fuller accounts</h3><p>A Chart of Accounts grouped the way a balance sheet is read, depreciation on your assets, and set-off between parties through a journal voucher.</p></article>
+  </div>
+  <p class="fine">Some of these are not part of the free mobile plan.</p>
+ </div>
+</section>
 
-      <article id="online" class="reveal edition edition-online" aria-labelledby="ed-online-h">
-        <div class="edition-text">
-          <div class="edition-tag">Jurisbooks <span>· recommended</span></div>
-          <h3 id="ed-online-h">Your books, current on every computer you use.</h3>
-          <p>Sign in once with your mobile number or Google account, then simply open Jurisbooks with your PIN. Your books are kept safely in the cloud and stay identical on every computer &mdash; at the counter, in the godown, or at your accountant&rsquo;s desk.</p>
-          <ul class="edition-points">
-            <li><b>Keeps working without internet.</b> Carry on billing when the connection drops; everything is sent the moment you are back online.</li>
-            <li><b>Your team, with the right access.</b> Give staff their own logins and decide exactly what each person may see and do.</li>
-            <li><b>Always up to date.</b> New versions arrive by themselves &mdash; one click and you are on the latest.</li>
-            <li><b>A second copy in your Google Drive,</b> if you would like one.</li>
-          </ul>
-          <div class="edition-ctas">
-            <span class="btn btn-download is-soon" data-download="online-windows" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>Start your free trial<span class="soon-badge">Coming soon</span></span>
-            <a href="https://play.google.com/store/apps/details?id=com.jurisbooks.app" target="_blank" rel="noopener" class="btn btn-primary">Get it on Google Play</a>
-            <a href="online.html" class="btn btn-outline">Explore Online &rarr;</a>
-          </div>
-          <p class="edition-foot">From &#8377;10,000 a year (exclusive of GST) &middot; 7-day free trial &middot; Windows 10 and 11</p>
-        </div>
-        <figure class="edition-shot"><img src="images/screens/01-dashboard-800.webp" width="800" height="500" alt="Jurisbooks dashboard with sales, cash, bank and low-stock alerts" loading="lazy" decoding="async"></figure>
-      </article>
+<section class="band">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="label">What it looks after</div><h2>The work of a day, <i>handled quietly.</i></h2></div>
+   <p>From the counter to the accountant&rsquo;s desk, in one place.</p>
+  </div>
+  <div class="grid">
+   <article><div class="no">i.</div><h3>Billing and counter</h3><p>GST invoices in seconds. At the counter take cash, UPI or card. Share the bill on WhatsApp or by SMS, with a UPI QR on it.</p></article>
+   <article><div class="no">ii.</div><h3>Stock</h3><p>Every sale and purchase moves it. Low items turn red. Batch and expiry, price lists and delivery challans are there when you need them.</p></article>
+   <article><div class="no">iii.</div><h3>GST</h3><p>Rate-wise, HSN-wise and B2B / B2C summaries, net payable, and ready files for GSTR-1 and e-way bills. Reports are part of Premium.</p></article>
+   <article><div class="no">iv.</div><h3>Accounts</h3><p>A running balance for every party, one record of all cash and bank money, and profit on every bill.</p></article>
+   <article><div class="no">v.</div><h3>Dispatch</h3><p>Your packer gets the slip on a phone, without rates or amounts, and you see each order through to the transport. In the cloud, on Premium plans.</p></article>
+   <article><div class="no">vi.</div><h3>Moving in</h3><p>Bring your old data across from Tally or Vyapar. We help you set up, and there are free training videos.</p></article>
+  </div>
+ </div>
+</section>
 
-      <article id="offline" class="reveal edition edition-offline" aria-labelledby="ed-offline-h">
-        <div class="edition-text">
-          <div class="edition-tag">Jurisbooks Offline</div>
-          <h3 id="ed-offline-h">Complete books on your own computer.</h3>
-          <p>The same thorough accounting, installed on one computer and working entirely without the internet. Ideal for a single shop or office that prefers to keep everything on its own premises.</p>
-          <ul class="edition-points">
-            <li><b>No internet, no sign-in.</b> Install it and start billing.</li>
-            <li><b>Automatic daily backups</b> to a folder or drive of your choice.</li>
-            <li><b>Office network sharing</b> with Business Premium &mdash; several computers, one set of books.</li>
-          </ul>
-          <div class="edition-ctas">
-            <a href="tel:+919220499490" class="btn btn-primary">Call us &middot; +91 92204 99490</a>
-            <a href="offline.html" class="btn btn-outline">Explore Offline &rarr;</a>
-          </div>
-          <p class="edition-foot">Available by arrangement · call us for a demonstration and pricing&nbsp;Calls: all 7 days, 10 am to 8 pm</p>
-        </div>
-        <figure class="edition-shot"><img src="images/screens/03-invoice-800.webp" width="800" height="500" alt="A GST tax invoice produced by Jurisbooks" loading="lazy" decoding="async"></figure>
-      </article>
-    </div>
-  </section>
+<section>
+ <div class="wrap">
+  <div class="head">
+   <div><div class="label">The product</div><h2>Clear screens. <i>Nothing to decode.</i></h2></div>
+   <p>Shown with sample data from a fictional business. The same screens in the cloud and offline editions.</p>
+  </div>
+  <div class="tour">
+   <div class="list" id="list" role="tablist"></div>
+   <div><div class="frame"><img id="shot" alt=""></div><p class="caption" id="cap" aria-live="polite"></p></div>
+  </div>
+  <video controls preload="none" playsinline poster="images/tour-poster.webp" aria-label="Short tour of Jurisbooks"><source src="videos/jurisbooks-tour.mp4" type="video/mp4"></video>
+ </div>
+</section>
 
-  <section class="section section-border-top" aria-labelledby="why-h">
-    <div class="container">
-      <div class="section-head">
-        <div class="eyebrow">Why businesses choose Jurisbooks</div>
-        <h2 id="why-h">Precision you can rely on. Simplicity you will enjoy.</h2>
-      </div>
-      <div class="pillars">
-        <div class="pillar-row reveal"><div class="idx">01</div><div><h3>Correct by design</h3><p>Built on genuine double-entry accounting. A sale, a purchase, a receipt or a return updates stock, the party&rsquo;s balance, cash or bank and your GST in a single step &mdash; so the Trial Balance, Profit &amp; Loss and Balance Sheet always agree.</p></div></div>
-        <div class="pillar-row reveal"><div class="idx">02</div><div><h3>Effortless every day</h3><p>Raise a GST invoice in seconds. Tax, round-off and the customer&rsquo;s outstanding balance are worked out for you, and the bill can go to your customer on WhatsApp in one click.</p></div></div>
-        <div class="pillar-row reveal"><div class="idx">03</div><div><h3>GST, handled properly</h3><p>CGST and SGST or IGST applied automatically, HSN-wise and rate-wise summaries, B2B and B2C views, a clear net-payable figure when it is time to file, and ready-made files for GSTR-1 and e-way bills.</p></div></div>
-        <div class="pillar-row reveal"><div class="idx">04</div><div><h3>Nothing is lost</h3><p>Work is saved as you go, backed up automatically and, with Online, kept in the cloud as well. A financial year can be closed and archived without disturbing the next.</p></div></div>
-        <div class="pillar-row reveal"><div class="idx">05</div><div><h3>People who answer</h3><p>Talk to us on WhatsApp or by phone, in English or Hindi. We help you set up, bring your old data across, and stay with you as your business grows.</p></div></div>
-      </div>
-    </div>
-  </section>
+<section class="band" id="editions">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="label">Editions</div><h2>Choose where <i>your books live.</i></h2></div>
+   <p>Both share the same billing, inventory and accounting engine.</p>
+  </div>
+  <div class="eds">
+   <article class="ed main">
+    <h3>Jurisbooks</h3>
+    <p>In the cloud. Recommended.</p>
+    <div class="price"><small>From</small> ₹10,000 <small>a year, GST extra</small></div>
+    <ul>
+     <li>The same books on every computer you sign in to</li>
+     <li>Billing carries on when the internet drops</li>
+     <li>Staff logins, with the rights you decide</li>
+     <li>Updates arrive by themselves</li>
+     <li>A second copy in your Google Drive, if you wish</li>
+    </ul>
+    <div class="row"><a class="btn" href="download.html" data-direct-download="online-windows">Download for Windows</a><a class="btn o" href="online.html">Read more</a></div>
+    <p class="fine">Windows 10 and 11. Seven-day free trial.</p>
+   </article>
+   <article class="ed">
+    <h3>Jurisbooks Offline</h3>
+    <p>On your own computer.</p>
+    <div class="price">By arrangement</div>
+    <ul>
+     <li>Works entirely without the internet</li>
+     <li>No sign-in: install it and start billing</li>
+     <li>Daily backups to a folder or drive you choose</li>
+     <li>Made for a single shop or office</li>
+    </ul>
+    <div class="row"><a class="btn" href="tel:+919220499490">Call +91 92204 99490</a><a class="btn o" href="offline.html">Read more</a></div>
+    <p class="fine">Calls: all 7 days, 10 am to 8 pm.</p>
+   </article>
+  </div>
+ </div>
+</section>
 
-  <section class="section showcase" id="screens" aria-labelledby="showcase-h">
-    <div class="container">
-      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
-        <div class="eyebrow">See it in action</div>
-        <h2 id="showcase-h">Real screens. Built for Indian businesses.</h2>
-        <p>Billing, stock, GST and complete accounting &mdash; the same screens in Online and Offline.</p>
-      </div>
-      <div class="slider" data-slider tabindex="0" role="region" aria-roledescription="carousel" aria-label="Jurisbooks screenshots">
-        <div class="slider-frame">
-          <div class="frame-bar"><i></i><i></i><i></i><span>Jurisbooks &mdash; Bright Star Traders (sample data)</span></div>
-          <div class="slides" aria-live="off">
-        <figure class="slide" aria-hidden="false"><img src="images/screens/01-dashboard-1600.webp" srcset="images/screens/01-dashboard-800.webp 800w, images/screens/01-dashboard-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Dashboard screen: Your whole business at a glance" loading="eager" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/02-new-sale-1600.webp" srcset="images/screens/02-new-sale-800.webp 800w, images/screens/02-new-sale-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Billing screen: Invoice in seconds" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/03-invoice-1600.webp" srcset="images/screens/03-invoice-800.webp 800w, images/screens/03-invoice-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks GST invoices screen: Professional GST invoices" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/04-items-1600.webp" srcset="images/screens/04-items-800.webp 800w, images/screens/04-items-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Inventory screen: Stock that updates itself" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/05-parties-1600.webp" srcset="images/screens/05-parties-800.webp 800w, images/screens/05-parties-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Parties screen: Know who owes what" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/06-ledger-1600.webp" srcset="images/screens/06-ledger-800.webp 800w, images/screens/06-ledger-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Ledger screen: Statement of account, any party" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/07-gst-reports-1600.webp" srcset="images/screens/07-gst-reports-800.webp 800w, images/screens/07-gst-reports-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks GST reports screen: GST summary, ready to file" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/08-balance-sheet-1600.webp" srcset="images/screens/08-balance-sheet-800.webp 800w, images/screens/08-balance-sheet-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Accounts screen: Books that balance" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/09-cash-bank-1600.webp" srcset="images/screens/09-cash-bank-800.webp 800w, images/screens/09-cash-bank-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Cash and bank screen: Every rupee tracked" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/10-pos-1600.webp" srcset="images/screens/10-pos-800.webp 800w, images/screens/10-pos-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks POS counter screen: billing at the counter" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/11-menu-groups-1600.webp" srcset="images/screens/11-menu-groups-800.webp 800w, images/screens/11-menu-groups-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Sales list in the Electric Violet colours with the grouped menu" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/12-screen-colours-1600.webp" srcset="images/screens/12-screen-colours-800.webp 800w, images/screens/12-screen-colours-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Dashboard in the Black and Gold colours" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/13-bill-profit-1600.webp" srcset="images/screens/13-bill-profit-800.webp 800w, images/screens/13-bill-profit-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Bill-wise profit report" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/14-business-type-1600.webp" srcset="images/screens/14-business-type-800.webp 800w, images/screens/14-business-type-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Choosing the kind of business" loading="lazy" decoding="async"></figure>
-        <figure class="slide" aria-hidden="true"><img src="images/screens/15-dispatch-1600.webp" srcset="images/screens/15-dispatch-800.webp 800w, images/screens/15-dispatch-1600.webp 1600w" sizes="(min-width:1080px) 1040px, 100vw" width="1600" height="1000" alt="Jurisbooks Dispatch page with packers, transport and status" loading="lazy" decoding="async"></figure>
-          </div>
-          <button type="button" class="slider-btn prev" aria-label="Previous screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
-          <button type="button" class="slider-btn next" aria-label="Next screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
-        </div>
-        <div class="captions" aria-live="polite">
-        <div class="cap"><h3>Your whole business at a glance</h3><p>Sales trend, recent sales, cash, bank and low-stock alerts on one screen.</p></div>
-        <div class="cap"><h3>Invoice in seconds</h3><p>Pick the customer and items. GST, round-off and the customer’s balance are worked out for you.</p></div>
-        <div class="cap"><h3>Professional GST invoices</h3><p>CGST/SGST or IGST split automatically. Print, save as PDF, or print original, duplicate and triplicate copies.</p></div>
-        <div class="cap"><h3>Stock that updates itself</h3><p>Every sale and purchase moves your stock. Items running low turn red before you run out.</p></div>
-        <div class="cap"><h3>Know who owes what</h3><p>A running balance for every customer and supplier, always up to date.</p></div>
-        <div class="cap"><h3>Statement of account, any party</h3><p>Every invoice and payment in order with a running balance you can print or download.</p></div>
-        <div class="cap"><h3>GST summary, ready to file<span class="cap-tag">Premium</span></h3><p>Output tax, input credit and net payable, plus rate-wise, HSN-wise and B2B / B2C views.</p></div>
-        <div class="cap"><h3>Books that balance<span class="cap-tag">Premium</span></h3><p>Trial Balance, Profit &amp; Loss and Balance Sheet, built from proper double-entry accounting.</p></div>
-        <div class="cap"><h3>Every rupee tracked</h3><p>One running record of all money in and out &mdash; cash, bank, or both combined.</p></div>
-        <div class="cap"><h3>POS / Counter<span class="cap-tag">New</span></h3><p>Scan or tap items, take cash, UPI or card, print - the sale goes into your books by itself.</p></div>
-        <div class="cap"><h3>A simpler menu<span class="cap-tag">New</span></h3><p>Sale, Purchase, Parties, Accounts in groups - one click opens a group, one click closes it.</p></div>
-        <div class="cap"><h3>Seven screen colours, four icon styles<span class="cap-tag">New</span></h3><p>Classic Navy, Black &amp; Gold, Ocean Blue and more - with Classic, Line, Colour tile or Comic icons.</p></div>
-        <div class="cap"><h3>Profit on every bill<span class="cap-tag">New</span></h3><p>Sale value, cost, profit and margin for each invoice, and the total for any period.</p></div>
-        <div class="cap"><h3>Set up for your trade<span class="cap-tag">New</span></h3><p>Kirana, garments, pharmacy, mobiles, hardware and more - the right boxes on every bill line.</p></div>
-        <div class="cap"><h3>Packing &amp; Dispatch<span class="cap-tag">New</span></h3><p>Who is packing, what is packed and what has left, with the LR number coming back to the bill.</p></div>
-        </div>
-        <div class="slider-dots" role="tablist" aria-label="Choose a screen"></div>
-      </div>
-      <p class="showcase-note">Screens show sample data from a fictional business. Items marked Premium are part of the Premium licence.</p>
-    </div>
-  </section>
+<section class="dark">
+ <div class="wrap split">
+  <div>
+   <div class="label">On Android</div>
+   <h2>Away from the desk, <i>not out of touch.</i></h2>
+   <p style="margin-top:20px">Jurisbooks is on Google Play, for the hours you spend away from the counter.</p>
+   <div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=com.jurisbooks.app">Get it on Google Play</a></div>
+  </div>
+  <img class="phone" src="images/screens/16-packer-phone.webp" alt="The Packer page on a phone">
+ </div>
+</section>
 
-  <section class="section live-social" id="social" aria-labelledby="social-h">
-    <div class="container">
-      <div class="head reveal">
-        <div class="section-head">
-          <div class="eyebrow">Gallery</div>
-          <h2 id="social-h">What we share on social media.</h2>
-          <p>New features, tips and short videos. Press any picture to see it in full.</p>
-        </div>
-        <div class="live-arrows">
-          <button type="button" id="socialPrev" aria-label="Previous pictures">&larr;</button>
-          <button type="button" id="socialNext" aria-label="Next pictures">&rarr;</button>
-        </div>
-      </div>
-      <ul class="live-rail" id="socialRail" tabindex="0" aria-label="Jurisbooks social media gallery">
-        <li><button type="button" data-video="videos/reel-whats-new.mp4"><img src="images/social/reel-poster.webp" width="540" height="675" alt="Play the short video: what is new in Jurisbooks" loading="lazy" decoding="async"><span class="play"><span><svg viewBox="0 0 24 24"><path d="M6 4l15 8-15 8z"/></svg></span></span></button></li>
-        <li><button type="button" data-full="images/social/p23-full.webp"><img src="images/social/p23.webp" width="600" height="750" alt="Dispatch: from bill to bags to the lorry" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p24-full.webp"><img src="images/social/p24.webp" width="600" height="750" alt="Packer app: your packing staff, on their phone" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p14-full.webp"><img src="images/social/p14.webp" width="600" height="750" alt="POS: a billing counter that keeps up" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p17-full.webp"><img src="images/social/p17.webp" width="600" height="750" alt="Seven screen colours" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p16-full.webp"><img src="images/social/p16.webp" width="600" height="750" alt="Four icon styles" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p15-full.webp"><img src="images/social/p15.webp" width="600" height="750" alt="A simpler menu" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p18-full.webp"><img src="images/social/p18.webp" width="600" height="750" alt="Set up for your kind of business" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p19-full.webp"><img src="images/social/p19.webp" width="600" height="750" alt="Your profit on every bill" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p20-full.webp"><img src="images/social/p20.webp" width="600" height="750" alt="Your customer gets the bill by SMS" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p21-full.webp"><img src="images/social/p21.webp" width="600" height="750" alt="A UPI QR on every bill" loading="lazy" decoding="async"></button></li>
-        <li><button type="button" data-full="images/social/p22-full.webp"><img src="images/social/p22.webp" width="600" height="750" alt="More done, in fewer clicks" loading="lazy" decoding="async"></button></li>
-      </ul>
-      <a class="btn btn-outline" href="https://www.instagram.com/jurisbooks_18/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Follow us on Instagram</a>
-      <a class="btn btn-outline" href="https://www.youtube.com/@Jurisbooks" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>Watch us on YouTube</a>
-      <a class="btn btn-outline" href="guides.html">Free training videos</a>
-    </div>
-    <dialog class="live-box" id="socialBox" aria-label="Gallery picture">
-      <div id="socialStage"></div>
-      <button type="button" class="close" aria-label="Close">&times;</button>
-      <button type="button" class="nav prev" aria-label="Previous">&larr;</button>
-      <button type="button" class="nav next" aria-label="Next">&rarr;</button>
-    </dialog>
-  </section>
-
-  <section class="section tour" id="tour" aria-labelledby="tour-h">
-    <div class="container">
-      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center;">
-        <div class="eyebrow">Watch the tour</div>
-        <h2 id="tour-h">Jurisbooks in about 30 seconds.</h2>
-      </div>
-      <div class="tour-video">
-        <video controls preload="none" playsinline poster="images/tour-poster.webp" aria-label="Short tour of Jurisbooks">
-          <source src="videos/jurisbooks-tour.mp4" type="video/mp4">
-          Your browser cannot play this video.
-        </video>
-      </div>
-    </div>
-  </section>
-
-  <section class="section cta-band" aria-labelledby="cta-h">
-    <div class="container">
-      <h2 id="cta-h">See your own business in Jurisbooks this week.</h2>
-      <p>Seven days free, with every feature of your plan. If you would like a guided start, we will walk you through it.</p>
-      <div class="hero-ctas">
-        <a href="#editions" class="btn btn-primary">Start your free trial</a>
-        <a href="demo.html" class="btn btn-outline">See the demo</a>
-      </div>
-    </div>
-  </section>
-
+<section class="close">
+ <div class="wrap">
+  <div class="label">Begin</div>
+  <h2>Keep the books <i>the business deserves.</i></h2>
+  <p>Try Jurisbooks with your own items and customers for seven days. If you would like a guided start, call or message us.</p>
+  <div class="row"><a class="btn" href="download.html" data-direct-download="online-windows">Start your free trial</a><a class="btn o" href="tel:+919220499490">Talk to us</a></div>
+ </div>
+</section>
 </main>
 
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="brand">
-          <svg viewBox="0 0 200 200"><path fill="#CDA24B" opacity=".95" d="M18 58 L94 40 L94 158 L18 148 Z"/><path fill="#CDA24B" opacity=".95" d="M182 58 L106 40 L106 158 L182 148 Z"/><rect fill="#CDA24B" x="98" y="36" width="4" height="126"/><text x="55" y="98" font-family="Georgia,serif" font-weight="700" font-size="46" text-anchor="middle" fill="#10162A">J</text><text x="145" y="98" font-family="Georgia,serif" font-weight="700" font-size="46" text-anchor="middle" fill="#10162A">B</text><rect fill="#10162A" x="38" y="118" width="34" height="4"/><rect fill="#10162A" x="38" y="132" width="26" height="4"/><rect fill="#10162A" x="128" y="118" width="34" height="4"/><rect fill="#10162A" x="128" y="132" width="26" height="4"/></svg>
-          Juris<span class="brand-accent">books<sup class="tm">™</sup></span>
-        </a>
-        <p>GST billing and complete double-entry accounting for Indian businesses &mdash; in the cloud or on your own computer. Effortless to use, exact to the last paisa.</p>
-        <form id="newsForm" class="news-form" novalidate>
+<div class="nx-footer"><div class="nx-wrap"><div class="nx-fg"><div><a class="nx-brand" href="index.html"><svg viewBox="0 0 200 200"><path fill="#CDA24B" opacity=".95" d="M18 58 L94 40 L94 158 L18 148 Z"/><path fill="#CDA24B" opacity=".95" d="M182 58 L106 40 L106 158 L182 148 Z"/><rect fill="#CDA24B" x="98" y="36" width="4" height="126"/><text x="55" y="98" font-family="Georgia,serif" font-weight="700" font-size="46" text-anchor="middle" fill="#10162A">J</text><text x="145" y="98" font-family="Georgia,serif" font-weight="700" font-size="46" text-anchor="middle" fill="#10162A">B</text><rect fill="#10162A" x="38" y="118" width="34" height="4"/><rect fill="#10162A" x="38" y="132" width="26" height="4"/><rect fill="#10162A" x="128" y="118" width="34" height="4"/><rect fill="#10162A" x="128" y="132" width="26" height="4"/></svg><span>Juris<b>books<sup>™</sup></b></span></a><p>Run your business, by the book.</p><form id="newsForm" class="news-form" novalidate>
           <label for="newsEmail" class="news-label">News, tips and new features &mdash; occasionally, never spam.</label>
           <div class="news-row"><input id="newsEmail" type="email" placeholder="Your email address" autocomplete="email" required><button type="submit" class="btn btn-primary">Subscribe</button></div>
           <input class="news-trap" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
           <p id="newsNote" class="news-note" role="status" aria-live="polite">You can unsubscribe at any time from any email. See our <a href="privacy.html">Privacy Notice</a>.</p>
-        </form>
-      </div>
-      <div class="footer-col">
-        <h4>Product</h4>
-        <ul>
-          <li><a href="online.html">Jurisbooks</a></li>
-          <li><a href="offline.html">Jurisbooks Offline</a></li>
-          <li><a href="features.html">Features</a></li>
-          <li><a href="pricing.html">Pricing</a></li>
-          <li><a href="download.html">Download &amp; updates</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="about.html">About Jurisbooks</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="terms.html">Terms of Service</a></li>
-          <li><a href="privacy.html">Privacy Notice</a></li>
-          <li><a href="refund.html">Refund &amp; Cancellation</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Learn &amp; follow</h4>
-        <ul>
-          <li><a href="demo.html">Demo, help &amp; all features</a></li>
-          <li><a href="guides.html">Free training videos</a></li>
-          <li><a href="https://www.youtube.com/@Jurisbooks" target="_blank" rel="noopener">YouTube</a></li>
-          <li><a href="https://www.instagram.com/jurisbooks_18/" target="_blank" rel="noopener">Instagram</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-play" style="display:flex;justify-content:center;margin:26px 0 4px;">
-      <a href="https://play.google.com/store/apps/details?id=com.jurisbooks.app" target="_blank" rel="noopener" aria-label="Get Jurisbooks on Google Play" style="display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;border:1px solid #a6a6a6;border-radius:9px;padding:9px 20px 9px 16px;text-decoration:none;line-height:1.15;">
-        <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true" style="flex:none;"><path fill="#00d0ff" d="M1 1.5v25L14 14z"/><path fill="#00f076" d="M1 1.5 14 14l4.2-4.1L3.2 1.3C2.3.8 1.4.9 1 1.5z"/><path fill="#ff3a44" d="M1 26.5 14 14l4.2 4.1-15 8.6c-.9.5-1.8.4-2.2-.2z"/><path fill="#ffc900" d="m18.2 9.9 5.6 3.2c1.3.7 1.3 1.1 0 1.8l-5.6 3.2L14 14z"/></svg>
-        <span style="display:flex;flex-direction:column;text-align:left;"><span style="font-size:11px;letter-spacing:.06em;">GET IT ON</span><span style="font-size:19px;font-weight:600;">Google Play</span></span>
-      </a>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Jurisbooks™. All rights reserved.</span>
-      <span>Run your business, by the book.</span>
-    </div>
-  </div>
-</footer>
+        </form></div><div class="nx-col"><h4>Product</h4><a href="online.html">Jurisbooks</a><a href="offline.html">Jurisbooks Offline</a><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="download.html">Download &amp; updates</a><a href="https://play.google.com/store/apps/details?id=com.jurisbooks.app" target="_blank" rel="noopener">Android app</a></div><div class="nx-col"><h4>Company</h4><a href="about.html">About</a><a href="contact.html">Contact</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Notice</a><a href="refund.html">Refund &amp; Cancellation</a></div><div class="nx-col"><h4>Learn</h4><a href="demo.html">Demo and help</a><a href="guides.html">Training videos</a><a href="https://www.youtube.com/@Jurisbooks" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/jurisbooks_18/" target="_blank" rel="noopener">Instagram</a></div></div><div class="nx-bottom"><span>© 2026 Jurisbooks™. All rights reserved.</span><span>Made for Indian businesses.</span></div></div></div>
 
 <script src="js/downloads.js"></script>
 <script src="js/main.js"></script>
 <script src="js/newsletter.js"></script>
 <script src="js/agree.js?v=20261213"></script>
 <script src="js/ads-tag.js"></script>
-<script src="js/slider.js"></script>
-<script src="js/home-live.js"></script>
+<script src="js/home-new.js?v=20261226"></script>
 </body>
 </html>
